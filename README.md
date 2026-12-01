@@ -1,8 +1,8 @@
 ï»¿# n8n-maker ê¢â¬â Skills de n8n para Claude Code
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -47,7 +47,7 @@ O conteêÂºdo real das skills mora em `skills/` (versionado, fêÂ¡cil de
 carrega. Uma fonte sêÂ³, sem cêÂ³pia duplicada.
 
 ```
-n8n-maker/
+arckhe-n8n-maker/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md
 ê¢âÅê¢ââ¬ê¢ââ¬ .claude/skills/              ê¢â â symlinks para ../../skills/*
 ê¢ââê¢ââ¬ê¢ââ¬ skills/
@@ -107,6 +107,6 @@ Skills de uso interno ARCKHÉ, mantidas neste repositêÂ³rio.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

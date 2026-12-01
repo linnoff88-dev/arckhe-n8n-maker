@@ -41,7 +41,7 @@ The actual skill content lives in `skills/` (versioned and easy to find);
 loads them from. One source, no duplicate copies.
 
 ```
-n8n-maker/
+arckhe-n8n-maker/
 ├── README.md
 ├── .claude/skills/              → symlinks to ../../skills/*
 └── skills/
