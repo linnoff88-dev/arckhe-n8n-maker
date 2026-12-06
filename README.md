@@ -1,4 +1,4 @@
-[![arckhe-n8n-maker — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-n8n-maker/)
+[![arckhe-n8n-maker — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-n8n-maker/guia/)
 
 # n8n-maker — Skills de n8n para Claude Code
 
